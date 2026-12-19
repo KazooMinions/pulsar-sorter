@@ -100,3 +100,8 @@ used because it does at least as well and retrains in seconds.
   with neural networks, and [SGAN](https://arxiv.org/abs/2010.07457) learns from few labels.
 
 No survey plots or downloaded data are included in this repository.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The HTRU1 data and the ATNF catalogue
+are downloaded separately and keep their own terms.

@@ -1,0 +1,7 @@
+numpy
+scipy
+pillow
+scikit-learn
+torch        # only for train.py
+matplotlib   # only for plot_results.py
+pytest       # only for the tests
